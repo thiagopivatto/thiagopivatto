@@ -1,30 +1,14 @@
-## Hi there 👋
-
-<!--
-**thiagopivatto/thiagopivatto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:07070b,50:6d28d9,100:8b5cf6&height=230&section=header&text=Thiago%20Pivatto&fontSize=62&fontColor=f4f2ff&fontAlignY=36&desc=Senior%20QA%20Engineer%20%C2%B7%20SDET%20%C2%B7%20Remote%20B2B%20%C2%B7%20UTC-3&descAlignY=58&descSize=20&descAlign=50" width="100%" alt="Thiago Pivatto — Senior QA Engineer" />
 
 <a href="https://www.thiagopivatto.com/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=760&lines=Quality+engineering+where+bugs+cost+real+money;Test+automation+%C2%B7+Release+gates+%C2%B7+SQL+%26+API+validation;AI-assisted+QA%2C+always+under+human+review" alt="Quality engineering for software where bugs cost real money" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=760&lines=Senior+QA+Engineer+%C2%B7+Financial%2C+Regulated+%26+Enterprise+Systems;Test+automation+%C2%B7+Release+gates+%C2%B7+SQL+%26+API+validation;AI-assisted+QA%2C+always+under+human+review" alt="Senior QA Engineer" />
 </a>
 
 <br/>
 
-[![Website](https://img.shields.io/badge/thiagopivatto.com-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white)](https://www.thiagopivatto.com/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/thiagopivatto) [![Email](https://img.shields.io/badge/Email-121218?style=for-the-badge&logo=gmail&logoColor=A78BFA)](mailto:thiago.pivatto@outlook.com) [![CV](https://img.shields.io/badge/Download_CV-121218?style=for-the-badge&logo=adobeacrobatreader&logoColor=A78BFA)](https://www.thiagopivatto.com/cv/Thiago_Pivatto_Senior_QA_Engineer.pdf)
+[![Website](https://img.shields.io/badge/thiagopivatto.com-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white)](https://www.thiagopivatto.com/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/thiagopivatto) [![Email](https://img.shields.io/badge/Email-121218?style=for-the-badge&logo=maildotru&logoColor=A78BFA)](mailto:thiago.pivatto@outlook.com) [![CV](https://img.shields.io/badge/Download_CV-121218?style=for-the-badge&logo=adobeacrobatreader&logoColor=A78BFA)](https://www.thiagopivatto.com/cv/Thiago_Pivatto_Senior_QA_Engineer.pdf)
 
 ![São Paulo](https://img.shields.io/badge/S%C3%A3o%20Paulo%2C%20Brazil-07070B?style=flat-square&logo=googlemaps&logoColor=A78BFA) ![Open to](https://img.shields.io/badge/Open%20to-International%20remote%20B2B%20%2F%20contractor-07070B?style=flat-square&labelColor=6D28D9) ![Languages](https://img.shields.io/badge/Languages-PT%20native%20%C2%B7%20EN%20fluent%20%C2%B7%20ES%20B1-07070B?style=flat-square&labelColor=6D28D9)
 
@@ -34,25 +18,25 @@ Here are some ideas to get you started:
 
 ## 👋 About me
 
-I'm a **Senior QA Engineer / SDET** with **9+ years** in QA, software testing and quality engineering, helping **banking, healthcare, CPG and global eCommerce** teams ship reliable software. For 5+ years I've worked remotely as a B2B consultant for US and EU enterprises such as Ascensus, Pfizer and The Weather Channel, always on global, multicultural teams and working directly in English with product and engineering leads.
+I'm a **Senior QA Engineer / SDET** with **9+ years** in QA, software testing and quality engineering, helping **banking, retirement, healthcare, CPG and global eCommerce** teams ship reliable software. I work remotely with US and EU enterprises such as **Ascensus, Pfizer, The Weather Channel, eShopWorld and Kimberly-Clark**, collaborating directly in English on global, multicultural teams with product and engineering stakeholders.
 
-I build test automation in **Java, C# and Groovy** (in a QA and automation context), dig deep into **SQL and APIs**, and use **AI tools under human review** to test faster.
+I build test automation in **Java, C# and Groovy** (in a QA and automation context), dig deep into **SQL and APIs**, and use **AI tools under human review** to test faster without sacrificing rigor.
 
 <table>
 <tr>
 <td align="center"><b>9+</b><br/><sub>years in QA across banking, retirement,<br/>fintech, healthcare, CPG, eCommerce & mobile</sub></td>
-<td align="center"><b>~100M</b><br/><sub>users on consumer mobile releases<br/>with go/no-go input</sub></td>
-<td align="center"><b>30+</b><br/><sub>countries covered in cross-border<br/>commerce and global CPG testing</sub></td>
-<td align="center"><b>2 days → 4 h</b><br/><sub>Salesforce regression runtime after the<br/>Katalon/Groovy framework I built</sub></td>
+<td align="center"><b>~100M</b><br/><sub>users on consumer mobile releases<br/>at The Weather Channel</sub></td>
+<td align="center"><b>30+</b><br/><sub>countries covered in cross-border<br/>eCommerce & global CPG testing</sub></td>
+<td align="center"><b>~2h → ~30 min</b><br/><sub>regression runtime after building the<br/>C# Selenium suite at Ágora</sub></td>
 </tr>
 </table>
 
 ### 🏆 Highlights
 
-- 🧪 Built a **Katalon/Groovy framework from scratch for 80+ Salesforce workflows**, integrated into **Azure DevOps CI**, cutting regression from **2 days to 4 hours**.
-- 📱 Built **Selenium/Appium frameworks for 150+ test cases**, using **Docker**.
-- 🚦 Defined **test strategy and release gates for 3+ teams**, with SQL data validation on **Oracle** and **SQL Server**.
-- 🤖 Use **GitHub Copilot, Cursor and Claude** for test design, test generation and failure analysis, with every generated case reviewed by a human.
+- 🧪 Built a **Selenium + C# (xUnit) and Appium** automation framework with **Docker** at Ágora Investimentos, cutting regression runtime from **~2 hours to ~30 minutes**.
+- ⚙️ Built a **Katalon/Groovy** test automation framework from scratch integrated into **Azure DevOps CI**.
+- 🗄️ Authored **300+ test cases** on US retirement/IRA platforms (Ascensus), **200+ test cases** in banking (Sopra — catching a **critical rounding defect before release**), and **10+ reusable Oracle SQL validation scripts** (Step Up for Students).
+- 🤖 Use **Cursor, Claude and GitHub Copilot** for test design, test generation and failure analysis, with every output verified under human review.
 
 ---
 
@@ -81,15 +65,14 @@ I build test automation in **Java, C# and Groovy** (in a QA and automation conte
 <img src="https://img.shields.io/badge/BrowserStack-6D28D9?style=for-the-badge&logo=browserstack&logoColor=white" alt="BrowserStack" />
 </p>
 
-**Practices:** Risk-based testing · Shift-left testing · Release gates · Regulatory & compliance testing · Financial data validation · E2E · Regression · Exploratory · UAT · Cross-browser & cross-device · Root cause analysis
+**Practices:** Risk-based testing · Shift-left testing · Release gates · Regulatory & compliance testing · Financial data validation · E2E · Regression · Exploratory · UAT · Cross-browser & cross-device · Root cause analysis · Peer review
 
-**AI-assisted QA:** GitHub Copilot · Cursor · Claude
+**AI-assisted QA:** Cursor · Claude · GitHub Copilot
 
 ### Personal projects & ongoing learning
 
 <p>
 <img src="https://img.shields.io/badge/Playwright-1A1A24?style=for-the-badge&logoColor=A78BFA" alt="Playwright" />
-<img src="https://img.shields.io/badge/Jenkins-1A1A24?style=for-the-badge&logo=jenkins&logoColor=A78BFA" alt="Jenkins" />
 <img src="https://img.shields.io/badge/Cypress-1A1A24?style=for-the-badge&logo=cypress&logoColor=A78BFA" alt="Cypress" />
 <img src="https://img.shields.io/badge/Vitest-1A1A24?style=for-the-badge&logo=vitest&logoColor=A78BFA" alt="Vitest" />
 <img src="https://img.shields.io/badge/REST_Assured-1A1A24?style=for-the-badge&logoColor=A78BFA" alt="REST Assured" />
@@ -106,6 +89,7 @@ I build test automation in **Java, C# and Groovy** (in a QA and automation conte
 <img src="https://img.shields.io/badge/GraphQL-1A1A24?style=for-the-badge&logo=graphql&logoColor=A78BFA" alt="GraphQL" />
 <img src="https://img.shields.io/badge/PostgreSQL-1A1A24?style=for-the-badge&logo=postgresql&logoColor=A78BFA" alt="PostgreSQL" />
 <img src="https://img.shields.io/badge/MongoDB-1A1A24?style=for-the-badge&logo=mongodb&logoColor=A78BFA" alt="MongoDB" />
+<img src="https://img.shields.io/badge/Jenkins-1A1A24?style=for-the-badge&logo=jenkins&logoColor=A78BFA" alt="Jenkins" />
 <img src="https://img.shields.io/badge/GitHub_Actions-1A1A24?style=for-the-badge&logo=githubactions&logoColor=A78BFA" alt="GitHub Actions" />
 <img src="https://img.shields.io/badge/Vercel-1A1A24?style=for-the-badge&logo=vercel&logoColor=A78BFA" alt="Vercel" />
 <img src="https://img.shields.io/badge/Cloudflare-1A1A24?style=for-the-badge&logo=cloudflare&logoColor=A78BFA" alt="Cloudflare" />
@@ -120,39 +104,11 @@ I build test automation in **Java, C# and Groovy** (in a QA and automation conte
 <tr>
 <td width="50%" valign="top">
 
-### 🎵 [Guess That Tune (TuneApp)](https://github.com/thiagopivatto/TuneApp)
+### 🌐 [Website — thiagopivatto.com](https://github.com/thiagopivatto/Thiago-Pivatto)
 
-Real-time multiplayer music-guessing game. Five single-player and local modes plus online casual and ranked matchmaking (1v1, 2v2, 3–6 player Arena), with Google, Spotify and Discord login.
+My personal site: a trilingual (**EN / PT-BR / ES**) portfolio with dark/light themes, structured around real QA experience and projects.
 
-`React` `TypeScript` `Vite` `Supabase` `Tailwind CSS` `Framer Motion` `Vitest` `Vercel`
-
-Tested with a **Vitest + React Testing Library** suite covering online matchmaking, screens and themes, plus **contract tests** for the Supabase SQL migrations and deploy configuration.
-
-[![Live](https://img.shields.io/badge/Live_site-8B5CF6?style=flat-square&logo=vercel&logoColor=white)](https://tune-app-virid.vercel.app) [![Source](https://img.shields.io/badge/Source-121218?style=flat-square&logo=github&logoColor=A78BFA)](https://github.com/thiagopivatto/TuneApp)
-
-</td>
-<td width="50%" valign="top">
-
-### 🤖 [Ultron](https://github.com/thiagopivatto/Ultron)
-
-Multi-LLM WhatsApp bot built with Node.js 20, Baileys and SQLite: AI chat, stickers, media downloads, group administration and more.
-
-`Node.js 20` `Baileys` `SQLite`
-
-Backed by **unit, smoke, handler dry-run, integration and latency-benchmark** test suites.
-
-[![Source](https://img.shields.io/badge/Source-121218?style=flat-square&logo=github&logoColor=A78BFA)](https://github.com/thiagopivatto/Ultron)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🌐 [thiagopivatto.com](https://github.com/thiagopivatto/Thiago-Pivatto)
-
-My personal site: a trilingual (EN / PT-BR / ES) portfolio generated from LinkedIn data, with dark/light themes.
-
-`Next.js` `React` `TypeScript` `Tailwind CSS` `next-intl`
+`Next.js` `React` `TypeScript` `Tailwind CSS` `next-intl` `Vercel`
 
 Quality is enforced in CI with **Playwright, axe, Lighthouse CI and visual regression**, plus guard tests that fail the build on unsupported claims.
 
@@ -161,13 +117,43 @@ Quality is enforced in CI with **Playwright, axe, Lighthouse CI and visual regre
 </td>
 <td width="50%" valign="top">
 
-### ✅ [QA-assessment](https://github.com/thiagopivatto/QA-assessment)
+### 🎭 [Playwright Framework (Universal QE)](https://github.com/thiagopivatto/Playwright-Framework)
 
-Senior QA Automation Engineer technical assessment on an e-commerce demo app: test plan, Gherkin scenarios and a **Playwright + TypeScript** suite with Page Object Model, UI and API tests, run cross-browser on Chromium, Firefox and WebKit.
+Local-first multi-app test framework for **web, API and database** validation in TypeScript or plain English, with a unified **control-plane dashboard** and CLI.
 
-`Playwright` `TypeScript` `Page Object Model` `API testing`
+`Playwright` `TypeScript` `Node.js 20` `HTTP API` `SQLite / Postgres`
 
-[![Source](https://img.shields.io/badge/Source-121218?style=flat-square&logo=github&logoColor=A78BFA)](https://github.com/thiagopivatto/QA-assessment)
+Includes parallel execution & mobile device viewports, failure classification (app / automation / environment), screenshot & trace evidence gallery, HTML/JSON/JUnit reports and 30-day flaky trend insights.
+
+[![Source](https://img.shields.io/badge/Source-121218?style=flat-square&logo=github&logoColor=A78BFA)](https://github.com/thiagopivatto/Playwright-Framework)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎵 [Guess That Tune (TuneApp)](https://github.com/thiagopivatto/TuneApp)
+
+Real-time multiplayer music-guessing game. Five single-player and local modes plus online casual and ranked matchmaking (1v1, 2v2, 3–6 player Arena), with Google, Spotify and Discord login.
+
+`React` `TypeScript` `Vite` `Supabase` `Tailwind CSS` `Framer Motion` `Vitest` `Vercel`
+
+Tested with a **Vitest + React Testing Library** suite covering online matchmaking, screens and themes, plus **contract tests** for Supabase SQL migrations and deploy configuration.
+
+[![Live](https://img.shields.io/badge/Live_site-8B5CF6?style=flat-square&logo=vercel&logoColor=white)](https://tune-app-virid.vercel.app) [![Source](https://img.shields.io/badge/Source-121218?style=flat-square&logo=github&logoColor=A78BFA)](https://github.com/thiagopivatto/TuneApp)
+
+</td>
+<td width="50%" valign="top">
+
+### 🤖 [Ultron](https://github.com/thiagopivatto/Ultron)
+
+Multi-LLM WhatsApp bot built with Node.js 20, Baileys and SQLite: AI chat, stickers, media downloads, group administration and automation utilities.
+
+`Node.js 20` `JavaScript` `Baileys` `SQLite`
+
+Backed by **unit, smoke, handler dry-run, integration and latency-benchmark** test suites.
+
+[![Source](https://img.shields.io/badge/Source-121218?style=flat-square&logo=github&logoColor=A78BFA)](https://github.com/thiagopivatto/Ultron)
 
 </td>
 </tr>
@@ -195,7 +181,7 @@ Senior QA Automation Engineer technical assessment on an e-commerce demo app: te
 **Hiring a Senior QA Engineer for a financial or regulated product?**
 Write with the role, the stack, and the risk that matters.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/thiagopivatto) [![Email](https://img.shields.io/badge/thiago.pivatto%40outlook.com-121218?style=for-the-badge&logo=gmail&logoColor=A78BFA)](mailto:thiago.pivatto@outlook.com) [![Website](https://img.shields.io/badge/thiagopivatto.com-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white)](https://www.thiagopivatto.com/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/thiagopivatto) [![Email](https://img.shields.io/badge/thiago.pivatto%40outlook.com-121218?style=for-the-badge&logo=maildotru&logoColor=A78BFA)](mailto:thiago.pivatto@outlook.com) [![Website](https://img.shields.io/badge/thiagopivatto.com-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white)](https://www.thiagopivatto.com/)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8b5cf6,50:6d28d9,100:07070b&height=120&section=footer" width="100%" alt="" />
 
