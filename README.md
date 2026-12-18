@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:07070b,50:6d28d9,100:8b5cf6&height=230&section=header&text=Thiago%20Pivatto&fontSize=62&fontColor=f4f2ff&fontAlignY=36&desc=Senior%20QA%20Engineer%20%C2%B7%20SDET%20%C2%B7%20Remote%20B2B%20%C2%B7%20UTC-3&descAlignY=58&descSize=20&descAlign=50" width="100%" alt="Thiago Pivatto — Senior QA Engineer" />
 
 <a href="https://www.thiagopivatto.com/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=760&lines=Senior+QA+Engineer+%C2%B7+Financial%2C+Regulated+%26+Enterprise+Systems;Test+automation+%C2%B7+Release+gates+%C2%B7+SQL+%26+API+validation;AI-assisted+QA%2C+always+under+human+review" alt="Senior QA Engineer" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=760&lines=Senior+QA+Engineer+%C2%B7;Test+automation+%C2%B7+Release+gates+%C2%B7+SQL+%26+API+validation;AI-assisted+QA%2C+always+under+human+review" alt="Senior QA Engineer" />
 </a>
 
 <br/>
